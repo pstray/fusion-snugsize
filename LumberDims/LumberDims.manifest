@@ -1,0 +1,11 @@
+{
+  "id": "LumberDims",
+  "name": "Lumber Dimension Attributes",
+  "description": "Adds snug-fit dimensions as attributes usable in parts lists.",
+  "version": "1.0.0",
+  "author": "Peder Stray",
+  "editable": true,
+  "runtime": "python",
+  "runOnStartup": true,
+  "entry": "LumberDims.py"
+}
